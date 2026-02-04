@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="qiaodw@10.242.187.58:22 password" autoUploadExternalChanges="true" showEqualInSync="true" showAutoUploadSettingsWarning="false">
+    <serverData>
+      <paths name="qiaodw@10.242.187.58:22 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/qiaodw/AAAI-MM_code/EMAFL" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="yjzhai@10.242.187.14:22">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/yjzhai/qdw/EMAFL" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteMappingsManager">
+    <list>
+      <list>
+        <remote-mappings server-id="python@sftp://dewen@155.69.148.113:22/home/dewen/anaconda3/envs/demo/bin/python3.7" />
+        <remote-mappings server-id="python@sftp://dewen@155.69.148.113:22/home/dewen/anaconda3/envs/MFedSA/bin/python3.8" />
+        <remote-mappings server-id="python@sftp://dewen@155.69.148.113:22/home/dewen/anaconda3/envs/EMAFL/bin/python3.8">
+          <settings>
+            <list>
+              <mapping local-root="$PROJECT_DIR$" remote-root="/home/dewen/qdw_code/EMAFL_code/EMAFL" />
+            </list>
+          </settings>
+        </remote-mappings>
+        <remote-mappings server-id="python@sftp://dewen@10.96.187.231:22/home/dewen/anaconda3/envs/EMAFL/bin/python3.8" />
+        <remote-mappings server-id="python@sftp://qiaodw@10.242.187.58:22/home/qiaodw/.conda/envs/EMAFL/bin/python3.8" />
+        <remote-mappings server-id="python@sftp://qiaodw@10.242.187.58:22/home/qiaodw/.conda/envs/AAAI_envs/bin/python3.8" />
+      </list>
+    </list>
+  </component>
+</project>
